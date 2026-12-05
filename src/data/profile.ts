@@ -83,7 +83,7 @@ export const differentiators = [
     title: 'I have formal security and infrastructure training',
     pitch:
       'PG-DITISS covered network defense and compliance, PKI, cyber forensics and operating system administration. That gives me fundamentals and vocabulary most application developers only pick up later on the job.',
-    evidence: 'PG-DITISS — 183/240 across six modules.',
+    evidence: 'PG-DITISS — 220/240 across six modules.',
   },
   {
     id: 'leadership',
@@ -279,7 +279,7 @@ export const experience = [
     summary:
       'Post-graduate diploma covering networking, Linux administration, DevOps, network defense, PKI, cyber forensics and security concepts. The capstone was an end-to-end DevSecOps delivery platform on AWS.',
     points: [
-      'Scored 183/240 across six modules, strongest in Fundamentals of Computer Networks at 35.',
+      'Scored 220/240 across six modules, strongest in Fundamentals of Computer Networks at 35.',
       'Built and documented a GitOps Kubernetes platform with integrated SAST, SCA and container scanning as the final project.',
       'Published module-wise CCEE preparation material that other candidates have since forked.',
     ],
@@ -309,7 +309,7 @@ export const education = [
     field: 'IT Infrastructure, Systems & Security',
     institute: 'C-DAC',
     year: '',
-    score: '183 / 240',
+    score: '220 / 240',
     highlight: true,
     modules: [
       { name: 'Fundamentals of Computer Networks', score: 35 },
