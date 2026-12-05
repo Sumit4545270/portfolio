@@ -105,7 +105,7 @@ export const about = {
   facts: [
     { label: 'Based in', value: 'Ravet, Pune, Maharashtra' },
     { label: 'Current role', value: 'Full Stack Software Engineer at Genzeon' },
-    { label: 'Focus', value: 'Full Stack · DevSecOps · Cloud Infrastructure' },
+    { label: 'Focus', value: 'Full Stack · DevSecOps · Cloud Infrastructure · Agentic AI · Gen AI' },
     { label: 'Public repositories', value: '16 on GitHub' },
   ],
 }

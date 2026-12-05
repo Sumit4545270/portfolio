@@ -11,7 +11,7 @@ const SOCIALS = [
   { label: 'GitHub', href: profile.links.github, icon: 'github' },
 ]
 
-const FOCUS = ['Full Stack', 'DevSecOps', 'Cloud Infrastructure']
+const FOCUS = ['Full Stack', 'DevSecOps', 'Cloud Infrastructure', 'Agentic AI', 'Gen AI']
 
 export function Hero() {
   return (
